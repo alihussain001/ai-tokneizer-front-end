@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-openai-bg text-openai-text font-sans antialiased;
+    background-color: #0b0c0e; /* Fallback deep background */
+  }
+
+  /* Custom scrollbar styling for a cleaner look */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: #101214;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: #2d3135;
+    border-radius: 4px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3e444a;
+  }
+}
+
+@layer utilities {
+  /* Glowing text effects */
+  .text-glow {
+    text-shadow: 0 0 10px rgba(59, 130, 246, 0.3);
+  }
+}
